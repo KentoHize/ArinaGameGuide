@@ -201,10 +201,10 @@
     "Choice2": "都怪你身後的女人",
     "Choice3": "馬爾基娜你也真是的",
     "Choice4": "關我屁事",
-    "BestChoice": 3,
-    "BestChoice2": 2,
+    "BestChoice": 2,
+    "BestChoice2": 3,
     "BestChoice3": null,
-    "Suggestion": null,
+    "Suggestion": "2 因為該角色很久以後才會用到，俠名+1實用\n3 魅力+1 亦可，另外可能很正確",
     "Memo": "1 權勢+1\n2 俠名+1\n3 馬爾基娜 魅力+1(可)\n4 阿爾圖 生存+1 (可能無法繼續事件)"
   },
   {
@@ -760,11 +760,11 @@
     "Choice2": "怪罪窮人",
     "Choice3": "我可以接濟你",
     "Choice4": "我可以接濟你女兒",
-    "BestChoice": null,
-    "BestChoice2": null,
-    "BestChoice3": null,
-    "Suggestion": null,
-    "Memo": "1 俠名+1\n2 5元\n3 事件 你需要多少錢"
+    "BestChoice": 2,
+    "BestChoice2": 3,
+    "BestChoice3": 1,
+    "Suggestion": "1 直接拿俠名\n2 是好選項\n3 透過惡名可以賺7元，但是要耗人監督",
+    "Memo": "1 俠名+1\n2 5元\n3 事件 你需要多少錢(賺10元或是3元換善名+1)\n4 惡名+1 權勢+1"
   },
   {
     "ID": 64,
@@ -776,8 +776,8 @@
     "BestChoice": 2,
     "BestChoice2": 3,
     "BestChoice3": null,
-    "Suggestion": null,
-    "Memo": "1 俠名+1\n3 權勢+1 5元\n4 惡名+1"
+    "Suggestion": "缺錢考慮3",
+    "Memo": "1 俠名+1\n2 善名+1 2元\n3 權勢+1 5元\n4 惡名+1"
   },
   {
     "ID": 21,
@@ -786,10 +786,10 @@
     "Choice2": "一起痛斥罪行",
     "Choice3": "與他劃清界線",
     "Choice4": "向蘇丹報告",
-    "BestChoice": null,
-    "BestChoice2": null,
+    "BestChoice": 2,
+    "BestChoice2": 4,
     "BestChoice3": null,
-    "Suggestion": null,
+    "Suggestion": "4 可得多一人追隨",
     "Memo": "1 金幣3\n2 俠名+1 權勢-1\n3 權勢+1 俠名-1\n4 被押進監獄(之後可能消失，付10元可得口無遮攔的囚犯，非食客一般追隨者)"
   },
   {
@@ -815,7 +815,7 @@
     "BestChoice": 1,
     "BestChoice2": 3,
     "BestChoice3": null,
-    "Suggestion": null,
+    "Suggestion": "1 賺錢大好時機\n3 俠名",
     "Memo": "1 投注資金 事件出現\n2 權勢-1 金幣2\n3 俠名+1\n"
   },
   {
@@ -866,9 +866,9 @@
     "Choice4": "你睡糊塗了",
     "BestChoice": 1,
     "BestChoice2": 3,
-    "BestChoice3": null,
-    "Suggestion": null,
-    "Memo": "1 幸福感+1\n2 梅姬激情+1\n3 靈視+1\n4 靈視-1 妻子的不滿+1\n\n有需要幸福感時幸福感，或是2 3"
+    "BestChoice3": 2,
+    "Suggestion": "1 有需要幸福感時幸福感\n或是2 3",
+    "Memo": "1 幸福感+1\n2 梅姬激情+1\n3 靈視+1\n4 靈視-1 妻子的不滿+1"
   },
   {
     "ID": 8,
@@ -946,7 +946,7 @@
     "BestChoice2": 4,
     "BestChoice3": null,
     "Suggestion": null,
-    "Memo": "1 惡名+1 善名-1\n2 惡名+1 俠名 -1 2 金幣\n3 善名+2 權勢-1\n4 俠名+1 權勢0-1"
+    "Memo": "1 惡名+1 善名-1\n2 惡名+1 俠名 -1 2 金幣\n3 善名+2 權勢-1\n4 俠名+1 權勢-1"
   },
   {
     "ID": 38,
@@ -997,8 +997,8 @@
     "BestChoice": 4,
     "BestChoice2": 2,
     "BestChoice3": null,
-    "Suggestion": null,
-    "Memo": "1 卡牌 秘密x1\n2 卡牌 背叛的朋友\n3 惡名+1 權勢+1\n4 善名+1 權勢+1"
+    "Suggestion": "需要奴隸的時候2還不錯",
+    "Memo": "1 卡牌 秘密x1\n2 卡牌 背叛的朋友(Stone 體魄1 魅力1)\n3 惡名+1 權勢+1\n4 善名+1 權勢+1"
   },
   {
     "ID": 17,
@@ -1015,7 +1015,7 @@
   },
   {
     "ID": 29,
-    "Question": "被歡愉之女冷落的尋歡客憤怒地指著被她們偏愛的男人",
+    "Question": "E 奈布哈尼\n被歡愉之女冷落的尋歡客憤怒地指著被她們偏愛的男人",
     "Choice1": "勸說被冷落的人",
     "Choice2": "勸說被偏愛的人",
     "Choice3": "作壁上觀",
@@ -1085,11 +1085,11 @@
     "Choice2": "智識",
     "Choice3": "身體",
     "Choice4": "神性",
-    "BestChoice": null,
-    "BestChoice2": null,
+    "BestChoice": 1,
+    "BestChoice2": 4,
     "BestChoice3": null,
     "Suggestion": null,
-    "Memo": "2 卡牌 Silver 洞察\n3 靈視-1 卡牌 戰術\n4 靈視+1 卡牌 秘氛"
+    "Memo": "1 靈視+1 Silver 預兆\n2 Silver 洞察\n3 靈視-1 卡牌 戰術\n4 靈視+1 卡牌 秘氛"
   },
   {
     "ID": 12,
@@ -1128,7 +1128,7 @@
     "BestChoice2": null,
     "BestChoice3": null,
     "Suggestion": null,
-    "Memo": "1 慷慨解囊 事件(捐10元)\n2 事件 破財消災\n3 善名-1(奇妙，照理來說是騙術)"
+    "Memo": "1 慷慨解囊 事件(捐10元)\n2 事件 破財消災(捐3元)\n3 善名-1(奇妙，照理來說是騙術)"
   },
   {
     "ID": 49,
@@ -1193,7 +1193,7 @@
     "BestChoice2": null,
     "BestChoice3": null,
     "Suggestion": null,
-    "Memo": "3 惡名+1\n4 權勢+1"
+    "Memo": "2 善名+1\n3 惡名+1\n4 權勢+1"
   },
   {
     "ID": 6,

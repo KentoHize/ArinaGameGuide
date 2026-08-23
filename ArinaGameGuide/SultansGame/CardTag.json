@@ -122,5 +122,13 @@
   {
     "Name": "Cultist",
     "CName": "異教徒"
+  },
+  {
+    "Name": "Steed",
+    "CName": "坐騎"
+  },
+  {
+    "Name": "Animal Handling",
+    "CName": "馴獸"
   }
 ]

@@ -17,6 +17,7 @@
     "Tag1": "Equipment",
     "Tag2": null,
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -37,6 +38,7 @@
     "Tag1": null,
     "Tag2": null,
     "Tag3": null,
+    "Tag4": null,
     "Memo": "生存+1 靈視+1"
   },
   {
@@ -57,13 +59,14 @@
     "Tag1": "Equipment",
     "Tag2": "Accessory",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
     "ID": 3,
     "Name": null,
     "CName": "大顆紅玉髓",
-    "Type": null,
+    "Type": "Gem",
     "Rank": "Brone",
     "Physique": null,
     "Charisma": 2,
@@ -77,6 +80,7 @@
     "Tag1": "Stackable",
     "Tag2": "Gem",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -97,6 +101,7 @@
     "Tag1": "Equipment",
     "Tag2": "Accessory",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -117,6 +122,7 @@
     "Tag1": "Equipment",
     "Tag2": "Accessory",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -137,6 +143,7 @@
     "Tag1": "Equipment",
     "Tag2": null,
     "Tag3": null,
+    "Tag4": null,
     "Memo": "奇珍"
   },
   {
@@ -157,6 +164,7 @@
     "Tag1": "Equipment",
     "Tag2": "Accessory",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -177,6 +185,7 @@
     "Tag1": null,
     "Tag2": null,
     "Tag3": null,
+    "Tag4": null,
     "Memo": "+2魅力 +2魔力"
   },
   {
@@ -197,13 +206,14 @@
     "Tag1": null,
     "Tag2": null,
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
     "ID": 10,
     "Name": null,
     "CName": "大顆祖母綠",
-    "Type": null,
+    "Type": "Gem",
     "Rank": null,
     "Physique": null,
     "Charisma": null,
@@ -217,13 +227,14 @@
     "Tag1": "Stackable",
     "Tag2": "Gem",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
     "ID": 11,
     "Name": null,
     "CName": "大顆紅寶石",
-    "Type": null,
+    "Type": "Gem",
     "Rank": null,
     "Physique": null,
     "Charisma": 1,
@@ -237,13 +248,14 @@
     "Tag1": "Stackable",
     "Tag2": "Gem",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
     "ID": 12,
     "Name": null,
     "CName": "小顆紅玉髓",
-    "Type": null,
+    "Type": "Gem",
     "Rank": "Stone",
     "Physique": null,
     "Charisma": 1,
@@ -257,13 +269,14 @@
     "Tag1": "Stackable",
     "Tag2": "Gem",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
     "ID": 13,
     "Name": null,
     "CName": "大顆瑪瑙",
-    "Type": null,
+    "Type": "Gem",
     "Rank": "Brone",
     "Physique": 2,
     "Charisma": null,
@@ -277,6 +290,7 @@
     "Tag1": "Stackable",
     "Tag2": "Gem",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -297,13 +311,14 @@
     "Tag1": null,
     "Tag2": null,
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
     "ID": 15,
     "Name": null,
     "CName": "小顆紫水晶",
-    "Type": null,
+    "Type": "Gem",
     "Rank": null,
     "Physique": null,
     "Charisma": null,
@@ -317,6 +332,7 @@
     "Tag1": "Stackable",
     "Tag2": "Gem",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -337,6 +353,7 @@
     "Tag1": null,
     "Tag2": null,
     "Tag3": null,
+    "Tag4": null,
     "Memo": "擴建用"
   },
   {
@@ -357,6 +374,7 @@
     "Tag1": "Equipment",
     "Tag2": "Accessory",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -377,13 +395,14 @@
     "Tag1": "Consumable",
     "Tag2": "Treasure",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
     "ID": 19,
     "Name": null,
     "CName": "大顆藍寶石",
-    "Type": null,
+    "Type": "Gem",
     "Rank": "Silver",
     "Physique": null,
     "Charisma": null,
@@ -397,6 +416,7 @@
     "Tag1": "Stackable",
     "Tag2": "Gem",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -417,6 +437,7 @@
     "Tag1": "Consumable",
     "Tag2": "Stackable",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -437,6 +458,7 @@
     "Tag1": "Consumable",
     "Tag2": "Stackable",
     "Tag3": "A Way Through",
+    "Tag4": null,
     "Memo": "這是一種打開城門的方法"
   },
   {
@@ -457,6 +479,7 @@
     "Tag1": "Equipment",
     "Tag2": "Weapon",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -477,6 +500,7 @@
     "Tag1": null,
     "Tag2": null,
     "Tag3": null,
+    "Tag4": null,
     "Memo": "可消除讒言?"
   },
   {
@@ -497,6 +521,7 @@
     "Tag1": "Equipment",
     "Tag2": "Accessory",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -517,6 +542,7 @@
     "Tag1": null,
     "Tag2": null,
     "Tag3": null,
+    "Tag4": null,
     "Memo": "散播黑暗-> 不再恐懼的自由"
   },
   {
@@ -537,6 +563,7 @@
     "Tag1": "Equipment",
     "Tag2": "Accessory",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -557,6 +584,7 @@
     "Tag1": "Equipment",
     "Tag2": "Weapon",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -577,6 +605,7 @@
     "Tag1": "Equipment",
     "Tag2": "Accessory",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -597,6 +626,7 @@
     "Tag1": "Equipment",
     "Tag2": "Accessory",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -617,6 +647,7 @@
     "Tag1": "Consumable",
     "Tag2": "A Way Through",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -637,6 +668,7 @@
     "Tag1": null,
     "Tag2": null,
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -657,6 +689,7 @@
     "Tag1": "Weapon",
     "Tag2": "Equipment",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -677,6 +710,7 @@
     "Tag1": "Equipment",
     "Tag2": "Accessory",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -697,6 +731,7 @@
     "Tag1": "Feast",
     "Tag2": null,
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -717,6 +752,7 @@
     "Tag1": "Equipment",
     "Tag2": "Accessory",
     "Tag3": null,
+    "Tag4": null,
     "Memo": "可回朔蘇丹卡"
   },
   {
@@ -737,6 +773,7 @@
     "Tag1": "Equipment",
     "Tag2": "Attire",
     "Tag3": "Treasure",
+    "Tag4": null,
     "Memo": "毒蛇神殿的獎勵"
   },
   {
@@ -757,6 +794,7 @@
     "Tag1": "Consumable",
     "Tag2": null,
     "Tag3": null,
+    "Tag4": null,
     "Memo": "靈感20\n改革2"
   },
   {
@@ -777,6 +815,7 @@
     "Tag1": "Equipment",
     "Tag2": "Attire",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -797,6 +836,7 @@
     "Tag1": "Accessory",
     "Tag2": null,
     "Tag3": null,
+    "Tag4": null,
     "Memo": "不會使受傷或疾病的人立刻死去?"
   },
   {
@@ -817,6 +857,7 @@
     "Tag1": "Book",
     "Tag2": null,
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -837,6 +878,7 @@
     "Tag1": "Love Poem",
     "Tag2": null,
     "Tag3": null,
+    "Tag4": null,
     "Memo": "消除妻子的不滿"
   },
   {
@@ -857,6 +899,7 @@
     "Tag1": "Consumable",
     "Tag2": "Astronomy",
     "Tag3": null,
+    "Tag4": null,
     "Memo": "消除讒言"
   },
   {
@@ -877,6 +920,7 @@
     "Tag1": "Equipment",
     "Tag2": "Accessory",
     "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   },
   {
@@ -897,6 +941,70 @@
     "Tag1": "Consumable",
     "Tag2": null,
     "Tag3": null,
+    "Tag4": null,
+    "Memo": ""
+  },
+  {
+    "ID": 45,
+    "Name": "Mechanical Horse",
+    "CName": "機關馬",
+    "Type": "Steed",
+    "Rank": "Silver",
+    "Physique": 6,
+    "Charisma": null,
+    "Combat": null,
+    "Survival": null,
+    "Sociability": null,
+    "Steath": null,
+    "Wisdom": null,
+    "Magic": null,
+    "Reroll": null,
+    "Tag1": "Equipment",
+    "Tag2": "Steed",
+    "Tag3": "Animal",
+    "Tag4": "Animal Handling",
+    "Memo": ""
+  },
+  {
+    "ID": 46,
+    "Name": null,
+    "CName": "再生護符",
+    "Type": null,
+    "Rank": "Silver",
+    "Physique": null,
+    "Charisma": null,
+    "Combat": null,
+    "Survival": null,
+    "Sociability": null,
+    "Steath": null,
+    "Wisdom": null,
+    "Magic": null,
+    "Reroll": null,
+    "Tag1": null,
+    "Tag2": null,
+    "Tag3": null,
+    "Tag4": null,
+    "Memo": "之前有受傷，事件後可以恢復"
+  },
+  {
+    "ID": 47,
+    "Name": "Ring of the Lovebirds",
+    "CName": "鴛鴦戒指",
+    "Type": "Accessory",
+    "Rank": "Silver",
+    "Physique": null,
+    "Charisma": 2,
+    "Combat": null,
+    "Survival": null,
+    "Sociability": null,
+    "Steath": 3,
+    "Wisdom": null,
+    "Magic": null,
+    "Reroll": null,
+    "Tag1": "Equipment",
+    "Tag2": "Accessory",
+    "Tag3": null,
+    "Tag4": null,
     "Memo": ""
   }
 ]

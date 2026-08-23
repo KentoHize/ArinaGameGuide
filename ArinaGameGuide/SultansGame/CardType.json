@@ -54,5 +54,13 @@
   {
     "Name": "Evidence",
     "CName": "證據"
+  },
+  {
+    "Name": "Steed",
+    "CName": "坐騎"
+  },
+  {
+    "Name": "Gem",
+    "CName": "寶石"
   }
 ]
