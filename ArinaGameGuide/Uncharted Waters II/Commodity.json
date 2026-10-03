@@ -70,6 +70,11 @@
     "Category": "食品"
   },
   {
+    "Name": "乳製品",
+    "Yomikata": "にゅうせいぶん",
+    "Category": "食品"
+  },
+  {
     "Name": "穀類",
     "Yomikata": "こくるい",
     "Category": "食品"
@@ -117,6 +122,11 @@
   {
     "Name": "絹織物",
     "Yomikata": "きぬおりもの",
+    "Category": "織物"
+  },
+  {
+    "Name": "ベルベット",
+    "Yomikata": null,
     "Category": "織物"
   },
   {
