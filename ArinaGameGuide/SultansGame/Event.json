@@ -393,7 +393,7 @@
     "Check4Attribute2": null,
     "Check4Adjust": null,
     "Check4Value": null,
-    "Memo": "舍館事件\n\n選項 放掉或居留"
+    "Memo": "舍館事件\n\n有點難\n\n選項 放掉或居留"
   },
   {
     "ID": 14,
@@ -1086,7 +1086,7 @@
     "Check4Attribute2": null,
     "Check4Adjust": null,
     "Check4Value": null,
-    "Memo": "中3"
+    "Memo": "中3\nSilver 4?"
   },
   {
     "ID": 37,
@@ -1647,7 +1647,7 @@
     "Check4Attribute2": null,
     "Check4Adjust": null,
     "Check4Value": null,
-    "Memo": ""
+    "Memo": "情報加值沒產生效果\n\n檢定困難事件\n\n"
   },
   {
     "ID": 54,
@@ -1685,10 +1685,10 @@
   {
     "ID": 55,
     "Name": "蘇丹的遊戲",
-    "Countdown": null,
+    "Countdown": 5,
     "Period": 3,
     "Reappear": false,
-    "NeedCharacter": null,
+    "NeedCharacter": "Protagonist",
     "NeedCharacter2": null,
     "NeedCharacter3": null,
     "NeedGold": null,
@@ -2604,7 +2604,7 @@
     "Check4Attribute2": null,
     "Check4Adjust": null,
     "Check4Value": null,
-    "Memo": "Gold 奧義書"
+    "Memo": "不檢定\n\n檢定\nSilver 書\nGold 奧義書"
   },
   {
     "ID": 84,
@@ -8062,9 +8062,9 @@
     "NeedCharacter3": null,
     "NeedGold": null,
     "GoldRequired": null,
-    "SultanCard": null,
-    "SultanRank": null,
-    "SutanCardRequired": null,
+    "SultanCard": "Bloodshed",
+    "SultanRank": "Silver",
+    "SutanCardRequired": "False",
     "Check1Attribute1": "Steath",
     "Check1Attribute2": "Wisdom",
     "Check1Attribute3": null,

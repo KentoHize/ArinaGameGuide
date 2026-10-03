@@ -1,0 +1,222 @@
+[
+  {
+    "Name": "チョウジ",
+    "Yomikata": null,
+    "Category": "香辛料"
+  },
+  {
+    "Name": "胡椒",
+    "Yomikata": "こしょ",
+    "Category": "香辛料"
+  },
+  {
+    "Name": "ビメント",
+    "Yomikata": null,
+    "Category": "香辛料"
+  },
+  {
+    "Name": "シナモン",
+    "Yomikata": null,
+    "Category": "香辛料"
+  },
+  {
+    "Name": "ナツメグ",
+    "Yomikata": null,
+    "Category": "香辛料"
+  },
+  {
+    "Name": "ジンジャー",
+    "Yomikata": null,
+    "Category": "香辛料"
+  },
+  {
+    "Name": "タバコ",
+    "Yomikata": null,
+    "Category": "嗜好品"
+  },
+  {
+    "Name": "コーヒー",
+    "Yomikata": null,
+    "Category": "嗜好品"
+  },
+  {
+    "Name": "茶",
+    "Yomikata": null,
+    "Category": "嗜好品"
+  },
+  {
+    "Name": "カカオ",
+    "Yomikata": null,
+    "Category": "嗜好品"
+  },
+  {
+    "Name": "砂糖",
+    "Yomikata": "さとう",
+    "Category": "食品"
+  },
+  {
+    "Name": "魚肉",
+    "Yomikata": "ぎょにく",
+    "Category": "食品"
+  },
+  {
+    "Name": "オリーブ油",
+    "Yomikata": null,
+    "Category": "食品"
+  },
+  {
+    "Name": "岩塩",
+    "Yomikata": "がんえん",
+    "Category": "食品"
+  },
+  {
+    "Name": "穀類",
+    "Yomikata": "こくるい",
+    "Category": "食品"
+  },
+  {
+    "Name": "ワイン",
+    "Yomikata": null,
+    "Category": "食品"
+  },
+  {
+    "Name": "生系",
+    "Yomikata": null,
+    "Category": "繊維"
+  },
+  {
+    "Name": "羊毛",
+    "Yomikata": null,
+    "Category": "繊維"
+  },
+  {
+    "Name": "木棉",
+    "Yomikata": null,
+    "Category": "繊維"
+  },
+  {
+    "Name": "麻",
+    "Yomikata": null,
+    "Category": "繊維"
+  },
+  {
+    "Name": "錦織物",
+    "Yomikata": "にしきおりもの",
+    "Category": "織物"
+  },
+  {
+    "Name": "毛織物",
+    "Yomikata": "けおりもの",
+    "Category": "織物"
+  },
+  {
+    "Name": "麻布",
+    "Yomikata": "あざぶ",
+    "Category": "織物"
+  },
+  {
+    "Name": "絹織物",
+    "Yomikata": "きぬおりもの",
+    "Category": "織物"
+  },
+  {
+    "Name": "珊瑚",
+    "Yomikata": "さんご",
+    "Category": "宝石"
+  },
+  {
+    "Name": "象牙",
+    "Yomikata": "ぞうげ",
+    "Category": "宝石"
+  },
+  {
+    "Name": "ベッコウ",
+    "Yomikata": null,
+    "Category": "宝石"
+  },
+  {
+    "Name": "琥珀",
+    "Yomikata": "こはく",
+    "Category": "宝石"
+  },
+  {
+    "Name": "真珠",
+    "Yomikata": "しんじゅ",
+    "Category": "宝石"
+  },
+  {
+    "Name": "金",
+    "Yomikata": "きん",
+    "Category": "貴金属"
+  },
+  {
+    "Name": "銀",
+    "Yomikata": "ぎん",
+    "Category": "貴金属"
+  },
+  {
+    "Name": "銅鉱石",
+    "Yomikata": "どうこうせき",
+    "Category": "鉱石"
+  },
+  {
+    "Name": "鉄鉱石",
+    "Yomikata": "てっこうせき",
+    "Category": "鉱石"
+  },
+  {
+    "Name": "錫鉱石",
+    "Yomikata": "すずこうせき",
+    "Category": "鉱石"
+  },
+  {
+    "Name": "美術品",
+    "Yomikata": "びじゅつひん",
+    "Category": "奢侈品"
+  },
+  {
+    "Name": "麝香",
+    "Yomikata": "じゃこう",
+    "Category": "奢侈品"
+  },
+  {
+    "Name": "絨毯",
+    "Yomikata": "じゅうたん",
+    "Category": "奢侈品"
+  },
+  {
+    "Name": "香水",
+    "Yomikata": "こうすい",
+    "Category": "奢侈品"
+  },
+  {
+    "Name": "ガラス玉",
+    "Yomikata": "がらすだま",
+    "Category": "その他"
+  },
+  {
+    "Name": "陶磁器",
+    "Yomikata": "とうじき",
+    "Category": "その他"
+  },
+  {
+    "Name": "武器",
+    "Yomikata": "ぶき",
+    "Category": "その他"
+  },
+  {
+    "Name": "染料",
+    "Yomikata": "せんりょう",
+    "Category": "その他"
+  },
+  {
+    "Name": "ガラス器",
+    "Yomikata": "ガラスき",
+    "Category": "その他"
+  },
+  {
+    "Name": "木材",
+    "Yomikata": "もくざい",
+    "Category": "その他"
+  }
+]
