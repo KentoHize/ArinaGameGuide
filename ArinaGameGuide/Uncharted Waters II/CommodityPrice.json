@@ -4,6 +4,7 @@
     "Harbor": "アテネ",
     "Commodity": "オリーブ油",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 36
   },
@@ -12,6 +13,7 @@
     "Harbor": "アテネ",
     "Commodity": "ガラス玉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 3
   },
@@ -20,6 +22,7 @@
     "Harbor": "アテネ",
     "Commodity": "ワイン",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 48
   },
@@ -28,6 +31,7 @@
     "Harbor": "アテネ",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 30
   },
@@ -36,6 +40,7 @@
     "Harbor": "アテネ",
     "Commodity": "穀類",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 21
   },
@@ -44,6 +49,7 @@
     "Harbor": "アテネ",
     "Commodity": "銅鉱石",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 178,
     "SellPrice": null
   },
@@ -52,6 +58,7 @@
     "Harbor": "アテネ",
     "Commodity": "美術品",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 367
   },
@@ -60,6 +67,7 @@
     "Harbor": "アテネ",
     "Commodity": "麻布",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 57
   },
@@ -68,6 +76,7 @@
     "Harbor": "アテネ",
     "Commodity": "木材",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 130,
     "SellPrice": null
   },
@@ -76,6 +85,7 @@
     "Harbor": "アテネ",
     "Commodity": "木棉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 46
   },
@@ -84,6 +94,7 @@
     "Harbor": "アテネ",
     "Commodity": "羊毛",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 79
   },
@@ -92,6 +103,7 @@
     "Harbor": "イスタンブール",
     "Commodity": "岩塩",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 66
   },
@@ -100,6 +112,7 @@
     "Harbor": "イスタンブール",
     "Commodity": "穀類",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 16
   },
@@ -108,6 +121,7 @@
     "Harbor": "イスタンブール",
     "Commodity": "染料",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 140
   },
@@ -116,6 +130,7 @@
     "Harbor": "イスタンブール",
     "Commodity": "銅鉱石",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 118
   },
@@ -124,6 +139,7 @@
     "Harbor": "イスタンブール",
     "Commodity": "乳製品",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 36
   },
@@ -132,6 +148,7 @@
     "Harbor": "イスタンブール",
     "Commodity": "美術品",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 404,
     "SellPrice": null
   },
@@ -140,6 +157,7 @@
     "Harbor": "イスタンブール",
     "Commodity": "木材",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 85
   },
@@ -148,6 +166,7 @@
     "Harbor": "イスタンブール",
     "Commodity": "木棉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 79
   },
@@ -156,6 +175,7 @@
     "Harbor": "イスタンブール",
     "Commodity": "羊毛",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 73
   },
@@ -164,6 +184,7 @@
     "Harbor": "イスタンブール",
     "Commodity": "絨毯",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 252
   },
@@ -172,6 +193,7 @@
     "Harbor": "ジェノヴァ",
     "Commodity": "オリーブ油",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 34
   },
@@ -180,6 +202,7 @@
     "Harbor": "ジェノヴァ",
     "Commodity": "ガラス玉",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 3
   },
@@ -188,6 +211,7 @@
     "Harbor": "ジェノヴァ",
     "Commodity": "シナモン",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 121,
     "SellPrice": null
   },
@@ -196,6 +220,7 @@
     "Harbor": "ジェノヴァ",
     "Commodity": "ジンジャー",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 65,
     "SellPrice": null
   },
@@ -204,6 +229,7 @@
     "Harbor": "ジェノヴァ",
     "Commodity": "チョウジ",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 151,
     "SellPrice": null
   },
@@ -212,6 +238,7 @@
     "Harbor": "ジェノヴァ",
     "Commodity": "ナツメグ",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 101,
     "SellPrice": null
   },
@@ -220,6 +247,7 @@
     "Harbor": "ジェノヴァ",
     "Commodity": "ビメント",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 70,
     "SellPrice": null
   },
@@ -228,6 +256,7 @@
     "Harbor": "ジェノヴァ",
     "Commodity": "ワイン",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 46
   },
@@ -236,6 +265,7 @@
     "Harbor": "ジェノヴァ",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 28
   },
@@ -244,6 +274,7 @@
     "Harbor": "ジェノヴァ",
     "Commodity": "銀",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 234
   },
@@ -252,6 +283,7 @@
     "Harbor": "ジェノヴァ",
     "Commodity": "胡椒",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 121,
     "SellPrice": null
   },
@@ -260,6 +292,7 @@
     "Harbor": "ジェノヴァ",
     "Commodity": "穀類",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 20
   },
@@ -268,6 +301,7 @@
     "Harbor": "ジェノヴァ",
     "Commodity": "麻布",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 58
   },
@@ -276,6 +310,7 @@
     "Harbor": "ジェノヴァ",
     "Commodity": "木棉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 45
   },
@@ -284,6 +319,7 @@
     "Harbor": "ジェノヴァ",
     "Commodity": "羊毛",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 79
   },
@@ -292,6 +328,7 @@
     "Harbor": "ナポリ",
     "Commodity": "オリーブ油",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 34
   },
@@ -300,6 +337,7 @@
     "Harbor": "ナポリ",
     "Commodity": "ガラス玉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 2
   },
@@ -308,6 +346,7 @@
     "Harbor": "ナポリ",
     "Commodity": "ワイン",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 46
   },
@@ -316,6 +355,7 @@
     "Harbor": "ナポリ",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 28
   },
@@ -324,6 +364,7 @@
     "Harbor": "ナポリ",
     "Commodity": "香水",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 104,
     "SellPrice": null
   },
@@ -332,6 +373,7 @@
     "Harbor": "ナポリ",
     "Commodity": "穀類",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 20
   },
@@ -340,6 +382,7 @@
     "Harbor": "ナポリ",
     "Commodity": "麻布",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 60
   },
@@ -348,6 +391,7 @@
     "Harbor": "ナポリ",
     "Commodity": "毛織物",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 81
   },
@@ -356,6 +400,7 @@
     "Harbor": "ナポリ",
     "Commodity": "木棉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 44
   },
@@ -364,6 +409,7 @@
     "Harbor": "ナポリ",
     "Commodity": "羊毛",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 75
   },
@@ -372,6 +418,7 @@
     "Harbor": "ベイルート",
     "Commodity": "香水",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 116,
     "SellPrice": null
   },
@@ -380,6 +427,7 @@
     "Harbor": "ベイルート",
     "Commodity": "穀類",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 15
   },
@@ -388,6 +436,7 @@
     "Harbor": "ベイルート",
     "Commodity": "乳製品",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 34
   },
@@ -396,6 +445,7 @@
     "Harbor": "ベイルート",
     "Commodity": "美術品",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 376,
     "SellPrice": null
   },
@@ -404,6 +454,7 @@
     "Harbor": "ベイルート",
     "Commodity": "木棉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 78
   },
@@ -412,6 +463,7 @@
     "Harbor": "マルセイユ",
     "Commodity": "オリーブ油",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 34
   },
@@ -420,6 +472,7 @@
     "Harbor": "マルセイユ",
     "Commodity": "ワイン",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 46
   },
@@ -428,6 +481,7 @@
     "Harbor": "マルセイユ",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 28
   },
@@ -436,6 +490,7 @@
     "Harbor": "マルセイユ",
     "Commodity": "金",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 1010,
     "SellPrice": null
   },
@@ -444,6 +499,7 @@
     "Harbor": "マルセイユ",
     "Commodity": "銀",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 242,
     "SellPrice": null
   },
@@ -452,6 +508,7 @@
     "Harbor": "マルセイユ",
     "Commodity": "香水",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 127
   },
@@ -460,6 +517,7 @@
     "Harbor": "マルセイユ",
     "Commodity": "穀類",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 20
   },
@@ -468,6 +526,7 @@
     "Harbor": "マルセイユ",
     "Commodity": "美術品",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 412,
     "SellPrice": null
   },
@@ -476,6 +535,7 @@
     "Harbor": "マルセイユ",
     "Commodity": "麻布",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 61
   },
@@ -484,6 +544,7 @@
     "Harbor": "マルセイユ",
     "Commodity": "木棉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 45
   },
@@ -492,6 +553,7 @@
     "Harbor": "マルセイユ",
     "Commodity": "絨毯",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 309,
     "SellPrice": null
   },
@@ -500,6 +562,7 @@
     "Harbor": "ラグーザ",
     "Commodity": "オリーブ油",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 36
   },
@@ -508,6 +571,7 @@
     "Harbor": "ラグーザ",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 30
   },
@@ -516,6 +580,7 @@
     "Harbor": "ラグーザ",
     "Commodity": "金",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 1020,
     "SellPrice": null
   },
@@ -524,6 +589,7 @@
     "Harbor": "ラグーザ",
     "Commodity": "銀",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 244,
     "SellPrice": null
   },
@@ -532,6 +598,7 @@
     "Harbor": "ラグーザ",
     "Commodity": "香水",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 98,
     "SellPrice": null
   },
@@ -540,6 +607,7 @@
     "Harbor": "ラグーザ",
     "Commodity": "穀類",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 21
   },
@@ -548,6 +616,7 @@
     "Harbor": "ラグーザ",
     "Commodity": "麻布",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 57
   },
@@ -556,6 +625,7 @@
     "Harbor": "ラグーザ",
     "Commodity": "木棉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 46
   },
@@ -564,6 +634,7 @@
     "Harbor": "ヤッファ",
     "Commodity": "乳製品",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 36
   },
@@ -572,6 +643,7 @@
     "Harbor": "ヤッファ",
     "Commodity": "穀類",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 16
   },
@@ -580,6 +652,7 @@
     "Harbor": "ヤッファ",
     "Commodity": "美術品",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 404,
     "SellPrice": null
   },
@@ -588,6 +661,7 @@
     "Harbor": "アレキサンドリア",
     "Commodity": "乳製品",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 36
   },
@@ -596,6 +670,7 @@
     "Harbor": "アレキサンドリア",
     "Commodity": "穀類",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 16
   },
@@ -604,6 +679,7 @@
     "Harbor": "アレキサンドリア",
     "Commodity": "岩塩",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 67
   },
@@ -612,6 +688,7 @@
     "Harbor": "アレキサンドリア",
     "Commodity": "木棉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 79
   },
@@ -620,6 +697,7 @@
     "Harbor": "アレキサンドリア",
     "Commodity": "羊毛",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 73
   },
@@ -628,6 +706,7 @@
     "Harbor": "アレキサンドリア",
     "Commodity": "銅鉱石",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 118
   },
@@ -636,6 +715,7 @@
     "Harbor": "アレキサンドリア",
     "Commodity": "染料",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 141
   },
@@ -644,6 +724,7 @@
     "Harbor": "アレキサンドリア",
     "Commodity": "木材",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 86
   },
@@ -652,6 +733,7 @@
     "Harbor": "アレキサンドリア",
     "Commodity": "錦織物",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 30
   },
@@ -660,6 +742,7 @@
     "Harbor": "トリポリ",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 30
   },
@@ -668,6 +751,7 @@
     "Harbor": "トリポリ",
     "Commodity": "オリーブ油",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 42
   },
@@ -676,6 +760,7 @@
     "Harbor": "トリポリ",
     "Commodity": "岩塩",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 73
   },
@@ -684,6 +769,7 @@
     "Harbor": "トリポリ",
     "Commodity": "羊毛",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 87
   },
@@ -692,6 +778,7 @@
     "Harbor": "トリポリ",
     "Commodity": "麻",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 43
   },
@@ -700,6 +787,7 @@
     "Harbor": "トリポリ",
     "Commodity": "麻布",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 60
   },
@@ -708,6 +796,7 @@
     "Harbor": "トリポリ",
     "Commodity": "穀類",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 25,
     "SellPrice": null
   },
@@ -716,6 +805,7 @@
     "Harbor": "トリポリ",
     "Commodity": "乳製品",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 35,
     "SellPrice": null
   },
@@ -724,6 +814,7 @@
     "Harbor": "トリポリ",
     "Commodity": "錦織物",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 65,
     "SellPrice": null
   },
@@ -732,6 +823,7 @@
     "Harbor": "チュニス",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 30
   },
@@ -740,6 +832,7 @@
     "Harbor": "チュニス",
     "Commodity": "オリーブ油",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 42
   },
@@ -748,6 +841,7 @@
     "Harbor": "チュニス",
     "Commodity": "麻",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 42
   },
@@ -756,6 +850,7 @@
     "Harbor": "アルジェ",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 28
   },
@@ -764,6 +859,7 @@
     "Harbor": "アルジェ",
     "Commodity": "オリーブ油",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 40
   },
@@ -772,6 +868,7 @@
     "Harbor": "アルジェ",
     "Commodity": "麻",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 42
   },
@@ -780,6 +877,7 @@
     "Harbor": "セウタ",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 28
   },
@@ -788,6 +886,7 @@
     "Harbor": "セウタ",
     "Commodity": "オリーブ油",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 40
   },
@@ -796,6 +895,7 @@
     "Harbor": "セウタ",
     "Commodity": "麻",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 42
   },
@@ -804,6 +904,7 @@
     "Harbor": "セビリア",
     "Commodity": "乳製品",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 36
   },
@@ -812,6 +913,7 @@
     "Harbor": "セビリア",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 24
   },
@@ -820,6 +922,7 @@
     "Harbor": "セビリア",
     "Commodity": "オリーブ油",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 33
   },
@@ -828,6 +931,7 @@
     "Harbor": "セビリア",
     "Commodity": "ワイン",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 43
   },
@@ -836,6 +940,7 @@
     "Harbor": "セビリア",
     "Commodity": "錦織物",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 85
   },
@@ -844,6 +949,7 @@
     "Harbor": "セビリア",
     "Commodity": "ベルベット",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 97
   },
@@ -852,6 +958,7 @@
     "Harbor": "セビリア",
     "Commodity": "麻布",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 61
   },
@@ -860,6 +967,7 @@
     "Harbor": "セビリア",
     "Commodity": "染料",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 139
   },
@@ -868,6 +976,7 @@
     "Harbor": "セビリア",
     "Commodity": "武器",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 139
   },
@@ -876,6 +985,7 @@
     "Harbor": "セビリア",
     "Commodity": "陶磁器",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 116
   },
@@ -884,6 +994,7 @@
     "Harbor": "セビリア",
     "Commodity": "麻",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 41,
     "SellPrice": null
   },
@@ -892,6 +1003,7 @@
     "Harbor": "リスボン",
     "Commodity": "乳製品",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 34
   },
@@ -900,6 +1012,7 @@
     "Harbor": "リスボン",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 22
   },
@@ -908,6 +1021,7 @@
     "Harbor": "リスボン",
     "Commodity": "オリーブ油",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 32
   },
@@ -916,6 +1030,7 @@
     "Harbor": "リスボン",
     "Commodity": "ワイン",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 40
   },
@@ -924,6 +1039,7 @@
     "Harbor": "リスボン",
     "Commodity": "錦織物",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 86
   },
@@ -932,6 +1048,7 @@
     "Harbor": "リスボン",
     "Commodity": "ベルベット",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 98
   },
@@ -940,6 +1057,7 @@
     "Harbor": "リスボン",
     "Commodity": "麻布",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 61
   },
@@ -948,6 +1066,7 @@
     "Harbor": "リスボン",
     "Commodity": "染料",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 141
   },
@@ -956,6 +1075,7 @@
     "Harbor": "リスボン",
     "Commodity": "武器",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 141
   },
@@ -964,6 +1084,7 @@
     "Harbor": "リスボン",
     "Commodity": "岩塩",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 43
   },
@@ -972,6 +1093,7 @@
     "Harbor": "リスボン",
     "Commodity": "麻",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 40,
     "SellPrice": null
   },
@@ -980,6 +1102,7 @@
     "Harbor": "リスボン",
     "Commodity": "陶磁器",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 116,
     "SellPrice": null
   },
@@ -988,6 +1111,7 @@
     "Harbor": "マディラ",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 30
   },
@@ -996,6 +1120,7 @@
     "Harbor": "マディラ",
     "Commodity": "麻",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 40
   },
@@ -1004,6 +1129,7 @@
     "Harbor": "マディラ",
     "Commodity": "砂糖",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 14
   },
@@ -1012,6 +1138,7 @@
     "Harbor": "マディラ",
     "Commodity": "乳製品",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 45,
     "SellPrice": null
   },
@@ -1020,6 +1147,7 @@
     "Harbor": "マディラ",
     "Commodity": "オリーブ油",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 60,
     "SellPrice": null
   },
@@ -1028,6 +1156,7 @@
     "Harbor": "マディラ",
     "Commodity": "岩塩",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 22,
     "SellPrice": null
   },
@@ -1036,6 +1165,7 @@
     "Harbor": "リスボン",
     "Commodity": "砂糖",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 44,
     "SellPrice": null
   },
@@ -1044,6 +1174,7 @@
     "Harbor": "サンタ・クルス",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 30
   },
@@ -1052,6 +1183,7 @@
     "Harbor": "サンタ・クルス",
     "Commodity": "麻",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 42
   },
@@ -1060,6 +1192,7 @@
     "Harbor": "サンタ・クルス",
     "Commodity": "オリーブ油",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 60,
     "SellPrice": null
   },
@@ -1068,6 +1201,7 @@
     "Harbor": "ボルドー",
     "Commodity": "乳製品",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 30
   },
@@ -1076,6 +1210,7 @@
     "Harbor": "ボルドー",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 24
   },
@@ -1084,6 +1219,7 @@
     "Harbor": "ボルドー",
     "Commodity": "穀類",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 24
   },
@@ -1092,6 +1228,7 @@
     "Harbor": "ボルドー",
     "Commodity": "木棉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 52
   },
@@ -1100,6 +1237,7 @@
     "Harbor": "ボルドー",
     "Commodity": "錦織物",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 69
   },
@@ -1108,6 +1246,7 @@
     "Harbor": "ボルドー",
     "Commodity": "ワイン",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 38
   },
@@ -1116,6 +1255,7 @@
     "Harbor": "ボルドー",
     "Commodity": "陶磁器",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 57,
     "SellPrice": null
   },
@@ -1124,6 +1264,7 @@
     "Harbor": "バレンシア",
     "Commodity": "乳製品",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 36
   },
@@ -1132,6 +1273,7 @@
     "Harbor": "バレンシア",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 24
   },
@@ -1140,6 +1282,7 @@
     "Harbor": "バレンシア",
     "Commodity": "オリーブ油",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 33
   },
@@ -1148,6 +1291,7 @@
     "Harbor": "バレンシア",
     "Commodity": "ワイン",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 43
   },
@@ -1156,6 +1300,7 @@
     "Harbor": "バレンシア",
     "Commodity": "錦織物",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 86
   },
@@ -1164,6 +1309,7 @@
     "Harbor": "バレンシア",
     "Commodity": "麻布",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 62
   },
@@ -1172,6 +1318,7 @@
     "Harbor": "バレンシア",
     "Commodity": "毛織物",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 69
   },
@@ -1180,6 +1327,7 @@
     "Harbor": "バルセロナ",
     "Commodity": "乳製品",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 33
   },
@@ -1188,6 +1336,7 @@
     "Harbor": "バルセロナ",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 22
   },
@@ -1196,6 +1345,7 @@
     "Harbor": "バルセロナ",
     "Commodity": "オリーブ油",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 31
   },
@@ -1204,6 +1354,7 @@
     "Harbor": "バルセロナ",
     "Commodity": "ワイン",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 40
   },
@@ -1212,6 +1363,7 @@
     "Harbor": "バルセロナ",
     "Commodity": "錦織物",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 81
   },
@@ -1220,6 +1372,7 @@
     "Harbor": "バルセロナ",
     "Commodity": "ベルベット",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 93
   },
@@ -1228,6 +1381,7 @@
     "Harbor": "バルセロナ",
     "Commodity": "麻布",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 58
   },
@@ -1236,6 +1390,7 @@
     "Harbor": "バルセロナ",
     "Commodity": "岩塩",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 51
   },
@@ -1244,6 +1399,7 @@
     "Harbor": "バルセロナ",
     "Commodity": "陶磁器",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 124,
     "SellPrice": null
   },
@@ -1252,6 +1408,7 @@
     "Harbor": "マルセイユ",
     "Commodity": "陶磁器",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 132,
     "SellPrice": null
   },
@@ -1260,6 +1417,7 @@
     "Harbor": "ピサ",
     "Commodity": "陶磁器",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 131,
     "SellPrice": null
   },
@@ -1268,6 +1426,7 @@
     "Harbor": "ボルドー",
     "Commodity": "香水",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 130,
     "SellPrice": null
   },
@@ -1276,6 +1435,7 @@
     "Harbor": "ボルドー",
     "Commodity": "絹織物",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 252,
     "SellPrice": null
   },
@@ -1284,6 +1444,7 @@
     "Harbor": "ロンドン",
     "Commodity": "乳製品",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 30
   },
@@ -1292,6 +1453,7 @@
     "Harbor": "ロンドン",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 24
   },
@@ -1300,6 +1462,7 @@
     "Harbor": "ロンドン",
     "Commodity": "穀類",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 24
   },
@@ -1308,6 +1471,7 @@
     "Harbor": "ロンドン",
     "Commodity": "木棉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 54
   },
@@ -1316,6 +1480,7 @@
     "Harbor": "ロンドン",
     "Commodity": "錦織物",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 73
   },
@@ -1324,6 +1489,7 @@
     "Harbor": "ロンドン",
     "Commodity": "鉄鉱石",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 126
   },
@@ -1332,6 +1498,7 @@
     "Harbor": "ロンドン",
     "Commodity": "羊毛",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 54
   },
@@ -1340,6 +1507,7 @@
     "Harbor": "ロンドン",
     "Commodity": "香水",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 133,
     "SellPrice": null
   },
@@ -1348,6 +1516,7 @@
     "Harbor": "ロンドン",
     "Commodity": "ワイン",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 58,
     "SellPrice": null
   },
@@ -1356,6 +1525,7 @@
     "Harbor": "アントワープ",
     "Commodity": "乳製品",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 30
   },
@@ -1364,6 +1534,7 @@
     "Harbor": "アントワープ",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 24
   },
@@ -1372,6 +1543,7 @@
     "Harbor": "アントワープ",
     "Commodity": "穀類",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 24
   },
@@ -1380,6 +1552,7 @@
     "Harbor": "アントワープ",
     "Commodity": "木棉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 52
   },
@@ -1388,6 +1561,7 @@
     "Harbor": "アントワープ",
     "Commodity": "錦織物",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 70
   },
@@ -1396,6 +1570,7 @@
     "Harbor": "アントワープ",
     "Commodity": "毛織物",
     "Special": true,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 61
   },
@@ -1404,6 +1579,7 @@
     "Harbor": "リスボン",
     "Commodity": "羊毛",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 73,
     "SellPrice": null
   },
@@ -1412,6 +1588,7 @@
     "Harbor": "アルギン島",
     "Commodity": "魚肉",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 28
   },
@@ -1420,6 +1597,7 @@
     "Harbor": "アルギン島",
     "Commodity": "麻",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": null,
     "SellPrice": 39
   },
@@ -1428,7 +1606,656 @@
     "Harbor": "アルギン島",
     "Commodity": "オリーブ油",
     "Special": false,
+    "AppearAt": null,
     "BuyPrice": 58,
     "SellPrice": null
+  },
+  {
+    "ID": 180,
+    "Harbor": "バルマ",
+    "Commodity": "魚肉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 30
+  },
+  {
+    "ID": 181,
+    "Harbor": "バルマ",
+    "Commodity": "穀類",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 21
+  },
+  {
+    "ID": 182,
+    "Harbor": "バルマ",
+    "Commodity": "オリーブ油",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 36
+  },
+  {
+    "ID": 183,
+    "Harbor": "バルマ",
+    "Commodity": "木棉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 46
+  },
+  {
+    "ID": 184,
+    "Harbor": "バルマ",
+    "Commodity": "麻布",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 58
+  },
+  {
+    "ID": 185,
+    "Harbor": "バルマ",
+    "Commodity": "陶磁器",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": 132,
+    "SellPrice": null
+  },
+  {
+    "ID": 186,
+    "Harbor": "ガンディア",
+    "Commodity": "魚肉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 28
+  },
+  {
+    "ID": 187,
+    "Harbor": "ガンディア",
+    "Commodity": "穀類",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 20
+  },
+  {
+    "ID": 188,
+    "Harbor": "ガンディア",
+    "Commodity": "オリーブ油",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 34
+  },
+  {
+    "ID": 189,
+    "Harbor": "ガンディア",
+    "Commodity": "木棉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 42
+  },
+  {
+    "ID": 190,
+    "Harbor": "ガンディア",
+    "Commodity": "麻布",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 56
+  },
+  {
+    "ID": 191,
+    "Harbor": "ガンディア",
+    "Commodity": "木材",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": 120,
+    "SellPrice": null
+  },
+  {
+    "ID": 192,
+    "Harbor": "シラクサ",
+    "Commodity": "魚肉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 30
+  },
+  {
+    "ID": 193,
+    "Harbor": "シラクサ",
+    "Commodity": "穀類",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 21
+  },
+  {
+    "ID": 194,
+    "Harbor": "シラクサ",
+    "Commodity": "オリーブ油",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 36
+  },
+  {
+    "ID": 195,
+    "Harbor": "シラクサ",
+    "Commodity": "ワイン",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 48
+  },
+  {
+    "ID": 196,
+    "Harbor": "シラクサ",
+    "Commodity": "木棉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 46
+  },
+  {
+    "ID": 197,
+    "Harbor": "シラクサ",
+    "Commodity": "麻布",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 61
+  },
+  {
+    "ID": 198,
+    "Harbor": "サンタ・クルス",
+    "Commodity": "ガラス玉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": 46,
+    "SellPrice": null
+  },
+  {
+    "ID": 199,
+    "Harbor": "バサースト",
+    "Commodity": "魚肉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 28
+  },
+  {
+    "ID": 200,
+    "Harbor": "バサースト",
+    "Commodity": "麻",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 40
+  },
+  {
+    "ID": 201,
+    "Harbor": "ビソウ",
+    "Commodity": "魚肉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 28
+  },
+  {
+    "ID": 202,
+    "Harbor": "ビソウ",
+    "Commodity": "麻",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 42
+  },
+  {
+    "ID": 203,
+    "Harbor": "アビジャン",
+    "Commodity": "魚肉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 30
+  },
+  {
+    "ID": 204,
+    "Harbor": "アビジャン",
+    "Commodity": "麻",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 42
+  },
+  {
+    "ID": 205,
+    "Harbor": "サン・ジョルジュ",
+    "Commodity": "魚肉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 30
+  },
+  {
+    "ID": 206,
+    "Harbor": "サン・ジョルジュ",
+    "Commodity": "麻",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 42
+  },
+  {
+    "ID": 207,
+    "Harbor": "サン・ジョルジュ",
+    "Commodity": "象牙",
+    "Special": true,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 117
+  },
+  {
+    "ID": 208,
+    "Harbor": "セウタ",
+    "Commodity": "象牙",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": 260,
+    "SellPrice": null
+  },
+  {
+    "ID": 209,
+    "Harbor": "セビリア",
+    "Commodity": "象牙",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": 280,
+    "SellPrice": null
+  },
+  {
+    "ID": 210,
+    "Harbor": "マディラ",
+    "Commodity": "カカオ",
+    "Special": false,
+    "AppearAt": 309,
+    "BuyPrice": null,
+    "SellPrice": 60
+  },
+  {
+    "ID": 211,
+    "Harbor": "マディラ",
+    "Commodity": "麻布",
+    "Special": false,
+    "AppearAt": 309,
+    "BuyPrice": null,
+    "SellPrice": 54
+  },
+  {
+    "ID": 212,
+    "Harbor": "マディラ",
+    "Commodity": "琥珀",
+    "Special": false,
+    "AppearAt": 309,
+    "BuyPrice": null,
+    "SellPrice": 255
+  },
+  {
+    "ID": 213,
+    "Harbor": "リスボン",
+    "Commodity": "カカオ",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": 105,
+    "SellPrice": null
+  },
+  {
+    "ID": 214,
+    "Harbor": "リスボン",
+    "Commodity": "琥珀",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": 306,
+    "SellPrice": null
+  },
+  {
+    "ID": 215,
+    "Harbor": "ブリストル",
+    "Commodity": "乳製品",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 30
+  },
+  {
+    "ID": 216,
+    "Harbor": "ブリストル",
+    "Commodity": "魚肉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 24
+  },
+  {
+    "ID": 217,
+    "Harbor": "ブリストル",
+    "Commodity": "穀類",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 24
+  },
+  {
+    "ID": 218,
+    "Harbor": "ブリストル",
+    "Commodity": "木棉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 54
+  },
+  {
+    "ID": 219,
+    "Harbor": "ブリストル",
+    "Commodity": "ワイン",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": 59,
+    "SellPrice": null
+  },
+  {
+    "ID": 220,
+    "Harbor": "アムステルダム",
+    "Commodity": "乳製品",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 28
+  },
+  {
+    "ID": 221,
+    "Harbor": "アムステルダム",
+    "Commodity": "魚肉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 22
+  },
+  {
+    "ID": 222,
+    "Harbor": "アムステルダム",
+    "Commodity": "穀類",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 22
+  },
+  {
+    "ID": 223,
+    "Harbor": "アムステルダム",
+    "Commodity": "木棉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 22
+  },
+  {
+    "ID": 224,
+    "Harbor": "アムステルダム",
+    "Commodity": "錦織物",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 70
+  },
+  {
+    "ID": 225,
+    "Harbor": "アムステルダム",
+    "Commodity": "鉄鉱石",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 132
+  },
+  {
+    "ID": 226,
+    "Harbor": "アムステルダム",
+    "Commodity": "ガラス玉",
+    "Special": true,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 3
+  },
+  {
+    "ID": 227,
+    "Harbor": "アムステルダム",
+    "Commodity": "羊毛",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": 61,
+    "SellPrice": null
+  },
+  {
+    "ID": 228,
+    "Harbor": "ハンブルグ",
+    "Commodity": "乳製品",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 31
+  },
+  {
+    "ID": 229,
+    "Harbor": "ハンブルグ",
+    "Commodity": "魚肉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 25
+  },
+  {
+    "ID": 230,
+    "Harbor": "ハンブルグ",
+    "Commodity": "穀類",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 25
+  },
+  {
+    "ID": 231,
+    "Harbor": "ハンブルグ",
+    "Commodity": "木棉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 55
+  },
+  {
+    "ID": 232,
+    "Harbor": "ハンブルグ",
+    "Commodity": "錦織物",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 55
+  },
+  {
+    "ID": 233,
+    "Harbor": "ハンブルグ",
+    "Commodity": "染料",
+    "Special": true,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 102
+  },
+  {
+    "ID": 234,
+    "Harbor": "ハンブルグ",
+    "Commodity": "羊毛",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": 62,
+    "SellPrice": null
+  },
+  {
+    "ID": 235,
+    "Harbor": "オスロ",
+    "Commodity": "乳製品",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 30
+  },
+  {
+    "ID": 236,
+    "Harbor": "オスロ",
+    "Commodity": "魚肉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 24
+  },
+  {
+    "ID": 237,
+    "Harbor": "オスロ",
+    "Commodity": "穀類",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 24
+  },
+  {
+    "ID": 238,
+    "Harbor": "オスロ",
+    "Commodity": "木棉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 55
+  },
+  {
+    "ID": 239,
+    "Harbor": "オスロ",
+    "Commodity": "木材",
+    "Special": true,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 98
+  },
+  {
+    "ID": 240,
+    "Harbor": "オスロ",
+    "Commodity": "染料",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": 133,
+    "SellPrice": null
+  },
+  {
+    "ID": 241,
+    "Harbor": "コペンハーゲン",
+    "Commodity": "乳製品",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 30
+  },
+  {
+    "ID": 242,
+    "Harbor": "コペンハーゲン",
+    "Commodity": "魚肉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 24
+  },
+  {
+    "ID": 243,
+    "Harbor": "コペンハーゲン",
+    "Commodity": "穀類",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 24
+  },
+  {
+    "ID": 244,
+    "Harbor": "コペンハーゲン",
+    "Commodity": "木棉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 55
+  },
+  {
+    "ID": 245,
+    "Harbor": "コペンハーゲン",
+    "Commodity": "錦織物",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 72
+  },
+  {
+    "ID": 246,
+    "Harbor": "コペンハーゲン",
+    "Commodity": "ガラス器",
+    "Special": true,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 228
+  },
+  {
+    "ID": 247,
+    "Harbor": "コペンハーゲン",
+    "Commodity": "染料",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": 130,
+    "SellPrice": null
+  },
+  {
+    "ID": 248,
+    "Harbor": "リューベック",
+    "Commodity": "乳製品",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 30
+  },
+  {
+    "ID": 249,
+    "Harbor": "リューベック",
+    "Commodity": "魚肉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 24
+  },
+  {
+    "ID": 250,
+    "Harbor": "リューベック",
+    "Commodity": "穀類",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 24
+  },
+  {
+    "ID": 251,
+    "Harbor": "リューベック",
+    "Commodity": "木棉",
+    "Special": false,
+    "AppearAt": null,
+    "BuyPrice": null,
+    "SellPrice": 55
   }
 ]
