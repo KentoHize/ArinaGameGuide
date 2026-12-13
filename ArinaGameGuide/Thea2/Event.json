@@ -1,0 +1,389 @@
+[
+  {
+    "ID": 1,
+    "Name": "固定地圖 流浪者",
+    "Type": "Location",
+    "Description": "As you scour some old ruins for loot, you notice you're not the first to arrive.",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "跟流浪者對話會得知東邊較危險\n\n選擇西邊，獲得一些物資\n\n打敗他們得到一點物資\n\n東邊 詛咒與MR2戰鬥 -> +1 Max faith(chosen?)"
+  },
+  {
+    "ID": 2,
+    "Name": "",
+    "Type": "Location",
+    "Description": "You find an old house overgrown with greenery",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "給他食物\n\n結果探索到一點物品"
+  },
+  {
+    "ID": 3,
+    "Name": "1",
+    "Type": "Scavenger",
+    "Description": "",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "Intellect or Natural?\n解決事件，+7影響"
+  },
+  {
+    "ID": 4,
+    "Name": "隨機事件",
+    "Type": "Random",
+    "Description": "Meary from your travel",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "Turmoil or Magic\n->進入魔法挑戰\n打掉得到祝福"
+  },
+  {
+    "ID": 5,
+    "Name": "2",
+    "Type": "Scavenger",
+    "Description": "You find the vermin nest you were sent to clear",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "Rat -> 有離開事件 -> \n\n得到一些物品與祝福\n某人+2.6 Destiny"
+  },
+  {
+    "ID": 6,
+    "Name": "3",
+    "Type": "Scavenger",
+    "Description": "You find the makeshift goblin settlement that the scavengers asked you to get rid of",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "1.Go in closer to talk\n2. Skill 3 [Magic or Intellect] Try to reason with him\n-> 精緻戒指與2影響力\n3 Pay the greenskins to leave\n4. Attack\n5. Come back later\n\n事件解決6影響力\n"
+  },
+  {
+    "ID": 7,
+    "Name": "3",
+    "Type": "Scavenger",
+    "Description": "You spot the bandit camp that the scavengers asked you to clear",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "1.Pay the bandits to leave this place\n2. Phy 4 Attack\n3.Come back later\n4.Skill 2[Hunter or perception]These bandits seem determined to hunt for~~ ->\n解決事件但無特別獎勵\n "
+  },
+  {
+    "ID": 8,
+    "Name": "",
+    "Type": "Location",
+    "Description": "You discover the ruins of an  ancient human cemetery",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "1\n2 try to talking to them Skill R4 Confirm -> -1 to earthbound 與些許獎勵"
+  },
+  {
+    "ID": 9,
+    "Name": "",
+    "Type": "Location",
+    "Description": "You discover the ruins of an  ancient human cemetery, one where burial was clearly the custom(2)",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "1.Consider this setup carefully ->\n出現Phy R5，選1 結束事件\n2.Phy 3 Take the silver chain and leave quickly before anything comes out\n3.Open the crypt and see what happens. Be ready for a fight"
+  },
+  {
+    "ID": 10,
+    "Name": "Adventure",
+    "Type": "Random",
+    "Description": "A hurricane engulfs you!",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "1 Phy 4 Stay Strong -> 3階物"
+  },
+  {
+    "ID": 11,
+    "Name": "Adventure",
+    "Type": "Random",
+    "Description": "You come across a small hamlet..",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "1\n2\n3.[Perception]Agree to help, but go in quietly and try to assess the situation\n-> Skill 3 Try to talk -> Polar bear"
+  },
+  {
+    "ID": 12,
+    "Name": "Adventure",
+    "Type": "Random",
+    "Description": "The ruins are old and decrepit",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "南邊探索有時候會掉一些血\n同時找到2階原料"
+  },
+  {
+    "ID": 13,
+    "Name": "Adventure",
+    "Type": "Random",
+    "Description": "As you cross the woodland, you come across some wild piglets",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "選Battle 2[Hunter]會掉精神值"
+  },
+  {
+    "ID": 14,
+    "Name": "",
+    "Type": "Random",
+    "Description": "You come across a small farm",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "打敗農夫會得到雞寵物，加Int 血量\n\nAnimal Kinship 看出惡魔首領可以S7說服對方加入(再加一隻惡魔寵物 +1力 +1 Wit) -> 得到雞寵物"
+  },
+  {
+    "ID": 15,
+    "Name": "",
+    "Type": "Random",
+    "Description": "The path you were on seemed solid and safe,",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "Scout a safe route through the quicksand ->降低難度"
+  },
+  {
+    "ID": 16,
+    "Name": "",
+    "Type": "Random",
+    "Description": "You sit down to rest by a tall tree and notice that a stork stands proudly on its top",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "Nature or Intellect 出現額外選項 S2"
+  },
+  {
+    "ID": 17,
+    "Name": "",
+    "Type": "Slavyan",
+    "Description": "You find the small graveyard where the Slavyans think the unliving roam.",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": ""
+  },
+  {
+    "ID": 18,
+    "Name": "",
+    "Type": "Random",
+    "Description": "You spot an abandoned house. As you come closer, you see a sturdy old traven",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "Use your tools to open the trap door. +2.4 製作"
+  },
+  {
+    "ID": 19,
+    "Name": "",
+    "Type": "Location",
+    "Description": "You come across an unusual group of travelers",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "S4 Try to convince them to tell you more -> 得到2階骨27\n\n"
+  },
+  {
+    "ID": 20,
+    "Name": "",
+    "Type": "Location",
+    "Description": "You find the cabal of darkness that the spirit of light sent you to destroy",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "P5 \n\n之後可以得到人"
+  },
+  {
+    "ID": 21,
+    "Name": "",
+    "Type": "Random",
+    "Description": "You discover an orc burial ground. The setup is simple and pragmatic.",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "1.P5 -> 得到祝福並Loot"
+  },
+  {
+    "ID": 22,
+    "Name": "",
+    "Type": "Base",
+    "Description": "You hear rumours of bandits attacking folk close to your village. They may come here next.",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "[Perception]Send out Scout\n\nNow that you know the exact number~~~\n\n失去食物與部分物資，但避戰"
+  },
+  {
+    "ID": 23,
+    "Name": "",
+    "Type": "Base",
+    "Description": "After some heavy rain, you discover a nest of vipers has slithered its way into your cellar",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "[Hunter]降低難度"
+  },
+  {
+    "ID": 24,
+    "Name": "",
+    "Type": "Random",
+    "Description": "You are ambushed by grisly looking bandits who circle you like vultures",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "1.P5\n2.PR5 ->\n中強狗 和裝備等\n3.SR4"
+  },
+  {
+    "ID": 25,
+    "Name": "",
+    "Type": "Random",
+    "Description": "As night falls, you hear the howling of wolves likely out on the prowl.",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "S3 Lead the wolves into a trap -> Hunter可以加屬性"
+  },
+  {
+    "ID": 26,
+    "Name": "Thea Dating Game",
+    "Type": "Sub Quest",
+    "Description": "Welcome to the Dating Game",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "female one -> a Babina\n\n之後進入技能挑戰，失敗造成新角色大損血\n\nmale one ->\n1 -> Lovelace Water Demon，強度可\n2 -> Alfredo the Lover, 強度較弱\n3 -> Rattlebones 骷髏\n"
+  },
+  {
+    "ID": 27,
+    "Name": "",
+    "Type": "Base",
+    "Description": "For days now your idol has been acting oddly. Its usual glow of protective power is weak and it simply looks unwell.",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": ""
+  },
+  {
+    "ID": 28,
+    "Name": "",
+    "Type": "Base",
+    "Description": "You hear a scream coming from the banya.",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "[Wisdom]得知bannik"
+  },
+  {
+    "ID": 29,
+    "Name": "",
+    "Type": "Initial Village",
+    "Description": "You approach the beehive the Slavyans asked you to clear.",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "PR3 Attack\nSR2 [Druid or nature]\nSR2 [Froest folk] (只有Forest folk出戰) ->\n Stinger 2 Slavyan 5"
+  },
+  {
+    "ID": 30,
+    "Name": "",
+    "Type": "Location",
+    "Description": "You discover the ruins of an ancient human cemetery, one where burial was clearly the custom",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "dola情況 -> \n\nPR3 -> Kill the unliving -> 得到一點物資 +3 Resrach +5 Exp"
+  },
+  {
+    "ID": 31,
+    "Name": "",
+    "Type": "Random",
+    "Description": "You come across a cave and your scouts report that it has tunnels deep indisde, which may hold mysteries.",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "選擇等待會遭到襲擊"
+  },
+  {
+    "ID": 32,
+    "Name": "",
+    "Type": "Slavyan",
+    "Description": "You approach the area where the pack of boars you were asked to deal with is said to roam.",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "You know how to handle boars. Try to figure it out.\n(降低難度)\n\nComminucate SR2 (老鼠可以和豬溝通，限可溝通"
+  },
+  {
+    "ID": 33,
+    "Name": "",
+    "Type": "Random",
+    "Description": "You discover the ruins of an ancient human cemetery, one where burial was clearly the custom ",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "ghost 情況\n\n殺掉得到1稀有資源(也有沒有的時候)Forgotten essence\n\n幫助會得到一些2階石頭，但可能受到詛咒"
+  },
+  {
+    "ID": 34,
+    "Name": "Smith",
+    "Type": "Sub Quest",
+    "Description": "You find the lake where Bohdan's granddaughters may be hiding.",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "Water demon  特殊選項(只由Water demon 進行M2) +8 Water Demon Influ\nFemale 特殊選項\n\nSmith 有9戰鬥可以打 攻擊有81\n\n兩位置需先去有湖之處再去處理洞穴\n\n洞穴有9戰鬥可以打"
+  },
+  {
+    "ID": 35,
+    "Name": "The Rat's Tale",
+    "Type": "Sub Quest",
+    "Description": "A group of common rats approaches your rat and they ask to speak to them.",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "後續挑戰需要Rat來進行\n\n左 -> 右 -> 變成死屍Rat"
+  },
+  {
+    "ID": 36,
+    "Name": "",
+    "Type": "Base",
+    "Description": "Your village is attacked by creatures of darkness that assail every home with vicious ferocity.",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "The Guard 對turmoil or magic會加入的樣子"
+  },
+  {
+    "ID": 37,
+    "Name": "",
+    "Type": "Base",
+    "Description": "A Small group of refugees is seen travelling near your village.",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "SR6說服可得到小孩"
+  },
+  {
+    "ID": 38,
+    "Name": "Nature",
+    "Type": "Divine Quest",
+    "Description": "The strange crow marked this place on the map and said you",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "S6 [Nature]You sense great conflict within these creatures. Tell them you can guide them to true illumination and help them be free again by calling upon their natural bonds\n\n增加命運、智力、睿智 3屬性 "
+  },
+  {
+    "ID": 39,
+    "Name": "",
+    "Type": "Other Land",
+    "Description": "You discover an elven sacred ground, committed to the memory of the dead.",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "M5 Use the elf branch\n\n+6影響力、+2命運與一些物品"
+  },
+  {
+    "ID": 40,
+    "Name": "",
+    "Type": "Other Land",
+    "Description": "You are drawn to the site of another one of Mokosh's roots. This one is not assailed by light,",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": "offering cooked food -> 受詛咒"
+  },
+  {
+    "ID": 41,
+    "Name": "",
+    "Type": "Base",
+    "Description": "A figure of a woman crossing the village square was seen just before sundown,",
+    "AddResearch": null,
+    "AddExp": null,
+    "Memo": ""
+  },
+  {
+    "ID": 42,
+    "Name": "河邊事件?",
+    "Type": "Random",
+    "Description": "The seawaters stir and swirl before you in irregular circles and sudden bursts.",
+    "AddResearch": 2.0,
+    "AddExp": 2.6,
+    "Memo": "如果嘗試獵取會掉生命和靈魂HP\n\n並得到一些魚(不一定划算?)"
+  },
+  {
+    "ID": 43,
+    "Name": "Gold fish",
+    "Type": "Random",
+    "Description": "You see among the low-hanging mist two islands on the lake.",
+    "AddResearch": 2.0,
+    "AddExp": 2.0,
+    "Memo": "S2\n\nA fish in the river是正解\n\n得到金銀各8~9個"
+  }
+]
